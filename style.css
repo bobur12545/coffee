@@ -1,0 +1,192 @@
+.navbar-list {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.image {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: rgb(222, 222, 16);
+}
+
+.navbar-item {
+    width: 156px;
+    height: 110px;
+    padding-left: 6px;
+    padding-right: 6px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+}    
+
+.navbar-title {
+    text-align: center;
+    margin-top: 56px;
+}
+
+.navbar-link {
+    text-decoration: none;
+}
+
+.navbar-item  p {
+    font-size: 16px;
+    text-align: center;
+    color: black;
+}
+
+.navbar-item p:hover {
+    background-color: black;
+    color: white;
+}
+
+.bbb {
+    width: 88px; 
+    height: 88px;
+    border-radius: 50%;
+    background-color: blue;
+}
+
+.lll {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: aqua;
+}
+
+.jjj {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: red;
+}
+
+.ooo {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: wheat;
+}
+
+.iii {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: rgb(53, 53, 136);
+}
+
+.uuu {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: rgb(43, 146, 146);
+}
+
+.www {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: rgb(157, 114, 35);
+}
+
+.zzz {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: rgb(114, 114, 20);
+}
+
+.kkk {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: rgb(150, 150, 227);
+}
+
+.hhh {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: rgb(138, 222, 222);
+}
+
+.yyy {
+    width: 88px;
+   height: 88px;
+   border-radius: 50%;
+   background-color: pink;
+}
+
+.ggg {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color: rgb(122, 122, 174);
+}
+
+.ttt {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background-color:   rgb(132, 192, 192);
+}
+
+.navbar-two {
+    text-align: center;
+    padding-top: 15px;
+}
+
+
+
+
+.navbar-item2 {
+    width: 120px;
+    height: 120px;
+    padding-right: 6px;
+    padding-left: 6px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar-link2 {
+    text-decoration: none;
+}
+
+
+.navbar-list2 {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.rrr {
+    color: black;
+    width: 200px;
+    height: 240px;
+    border-radius: 10px;
+}
+
+
+.chat {
+    color: black;
+    width: 230px;
+    height: 230px;
+    border-radius: 10px;
+    padding-left: 400px;
+}
+
+.what {
+    color: black;
+    width: 230px;
+    height: 230px;
+    border-radius: 10px;
+    padding-left: 900px;
+}
+
+.oil {
+    color: black;
+    border-radius: 10px;
+    padding-left: 1400px;
+}
